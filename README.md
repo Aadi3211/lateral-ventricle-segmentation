@@ -1,2 +1,2 @@
-# brain-wmh-segmentation-fsl
-brain-wmh-segmentation-fsl
+lateral-ventricle-segmentation
+
