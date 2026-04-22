@@ -1,2 +1,2 @@
-Detection_of_pvwmhs_on_Brain_MRO
+Detection_of_pvwmhs_on_Brain_MRI
 
